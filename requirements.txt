@@ -1,0 +1,7 @@
+anthropic>=2.18
+beautifulsoup4>=4.14
+fastembed>=0.9
+lxml>=6.0
+numpy>=2.0
+pydantic>=2.14
+pytest>=9.0

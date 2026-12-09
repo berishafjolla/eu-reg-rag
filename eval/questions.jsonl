@@ -1,0 +1,40 @@
+{"question": "How quickly must a company tell the regulator about a data leak?", "law": "GDPR", "articles": ["33"]}
+{"question": "When do the people affected have to be told that their data was leaked?", "law": "GDPR", "articles": ["34"]}
+{"question": "Can someone ask a company to delete everything it holds about them?", "law": "GDPR", "articles": ["17"]}
+{"question": "Can I take my data from one service and move it to a competitor?", "law": "GDPR", "articles": ["20"]}
+{"question": "Which organisations have to appoint a data protection officer?", "law": "GDPR", "articles": ["37"]}
+{"question": "When is an impact assessment needed before starting to process data?", "law": "GDPR", "articles": ["35"]}
+{"question": "Can a decision about me be made by a computer alone?", "law": "GDPR", "articles": ["22"]}
+{"question": "What must the contract with a company that processes data for us contain?", "law": "GDPR", "articles": ["28"]}
+{"question": "What is the maximum fine for breaking the rules?", "law": "GDPR", "articles": ["83"]}
+{"question": "Can health data be processed?", "law": "GDPR", "articles": ["9"]}
+{"question": "Is social scoring of citizens allowed?", "law": "AI Act", "articles": ["5"]}
+{"question": "What quality criteria apply to the data used to train a high-risk system?", "law": "AI Act", "articles": ["10"]}
+{"question": "Who has to be able to stop or override a high-risk AI system?", "law": "AI Act", "articles": ["14"]}
+{"question": "Do staff who use AI need training?", "law": "AI Act", "articles": ["4"]}
+{"question": "Do deepfakes have to be labelled?", "law": "AI Act", "articles": ["50"]}
+{"question": "When does a general-purpose model count as having systemic risk?", "law": "AI Act", "articles": ["51"]}
+{"question": "What must providers of general-purpose models publish about their training content?", "law": "AI Act", "articles": ["53"]}
+{"question": "Which deployers must assess the impact on fundamental rights before using a system?", "law": "AI Act", "articles": ["27"]}
+{"question": "How long does a provider have to report a serious incident?", "law": "AI Act", "articles": ["73"]}
+{"question": "Does a high-risk AI system have to keep logs automatically?", "law": "AI Act", "articles": ["12", "19"]}
+{"question": "Who is ultimately responsible for managing ICT risk in a bank?", "law": "DORA", "articles": ["5"]}
+{"question": "What must a contract with a cloud provider include for a financial firm?", "law": "DORA", "articles": ["30"]}
+{"question": "How should financial firms decide how serious an IT incident is?", "law": "DORA", "articles": ["18"]}
+{"question": "Who must be told about a major IT incident at a bank?", "law": "DORA", "articles": ["19"]}
+{"question": "How often must threat-led penetration testing be done?", "law": "DORA", "articles": ["26"]}
+{"question": "What are the rules for backups and restoring systems?", "law": "DORA", "articles": ["12"]}
+{"question": "How is an IT supplier designated as critical for the financial sector?", "law": "DORA", "articles": ["31"]}
+{"question": "May banks share information about cyber threats with each other?", "law": "DORA", "articles": ["45"]}
+{"question": "What should a firm learn from an IT disruption afterwards?", "law": "DORA", "articles": ["13"]}
+{"question": "What must be checked about depending too much on one IT supplier?", "law": "DORA", "articles": ["29"]}
+{"question": "How often must the net asset value per share of a fund be calculated?", "law": "AIFMD Delegated Regulation", "articles": ["72"]}
+{"question": "What happens if the net asset value was calculated incorrectly?", "law": "AIFMD Delegated Regulation", "articles": ["72", "94"]}
+{"question": "What must the written valuation policy of a fund cover?", "law": "AIFMD Delegated Regulation", "articles": ["67"]}
+{"question": "What has to be explained when a model is used to value assets?", "law": "AIFMD Delegated Regulation", "articles": ["68"]}
+{"question": "How often must the assets of an open-ended fund be valued?", "law": "AIFMD Delegated Regulation", "articles": ["74"]}
+{"question": "What must the depositary check about how units are valued?", "law": "AIFMD Delegated Regulation", "articles": ["94"]}
+{"question": "How is leverage worked out with the gross method?", "law": "AIFMD Delegated Regulation", "articles": ["7"]}
+{"question": "How often should liquidity stress tests be run?", "law": "AIFMD Delegated Regulation", "articles": ["48"]}
+{"question": "How long must a fund manager keep its records?", "law": "AIFMD Delegated Regulation", "articles": ["66"]}
+{"question": "What does the permanent risk management function do?", "law": "AIFMD Delegated Regulation", "articles": ["39"]}
